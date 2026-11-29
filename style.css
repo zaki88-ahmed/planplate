@@ -14,6 +14,8 @@ nav button{flex:1;padding:14px 0;border:0;background:none;font-size:15px;color:v
 .meal small{color:var(--m);text-transform:uppercase;font-size:11px;letter-spacing:.05em;display:block}
 .sw{border:0;background:#eef6f0;color:var(--g);border-radius:10px;padding:8px 10px;font-size:16px}
 .item{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--b)}.item:first-of-type{border-top:0}
-.item input{width:22px;height:22px;accent-color:var(--g)}.item.done span{text-decoration:line-through;color:var(--m)}.item em{margin-left:auto;font-style:normal;color:var(--m)}
+.item input{width:22px;height:22px;accent-color:var(--g)}.item.done span{text-decoration:line-through;color:var(--m)}.item em{font-style:normal;color:var(--m)}
 .empty{text-align:center;color:var(--m);margin-top:60px}.sec{display:flex;justify-content:space-between}
 .ghost{background:#fff;color:var(--g);border:1px solid var(--g)}
+.item em{margin-inline-start:auto;margin-left:0}
+html[dir=rtl] .item em{margin-left:0}
